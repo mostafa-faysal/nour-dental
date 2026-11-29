@@ -1,15 +1,15 @@
-import Container from "@/components/common/Container";
+import Section from "@/components/common/Section";
 import PageIntro from "@/components/common/PageIntro";
 import BookingForm from "@/components/book/BookingForm";
 import ClinicInfo from "@/components/book/ClinicInfo";
 
-export const metadata = { title: "Contact | Nour Dental Clinic (concept demo)" };
+export const metadata = { title: "Book a visit | Nour Dental Clinic" };
 
 export default function BookPage() {
   return (
-    <Container>
-      <PageIntro pill="Book & contact" title="Let's find you a time." />
+    <Section>
+      <PageIntro pill="Book a visit" title="Let's find you a time." />
       <div className="grid items-start gap-[5vw] md:grid-cols-2"><BookingForm /><ClinicInfo /></div>
-    </Container>
+    </Section>
   );
 }

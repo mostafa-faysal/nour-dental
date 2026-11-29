@@ -1,17 +1,18 @@
-import Pill from "@/components/common/Pill";
+import Container from "@/components/common/Container";
 import Button from "@/components/common/Button";
-import HeroArt from "./HeroArt";
+import Photo from "@/components/common/Photo";
 
 export default function Hero() {
   return (
-    <section className="mx-auto grid max-w-[1300px] items-center gap-[5vw] px-[6vw] pb-[4vw] pt-[6vw] md:grid-cols-[1.1fr_1fr]">
+    <Container className="grid items-center gap-10 py-14 md:grid-cols-2 md:py-20">
       <div>
-        <Pill>Now booking for December</Pill>
-        <h1 className="my-3 text-[clamp(2.3rem,5vw,4rem)] font-bold leading-[1.08]">Dentistry that feels <span className="text-primary">unhurried</span>.</h1>
-        <p className="mb-6 max-w-[46ch] text-info">Check-ups, whitening, braces and implants in a quiet clinic in Maadi. Clear prices, no surprises, and time to ask every question.</p>
-        <div className="flex flex-wrap gap-3"><Button href="/book">Book a visit</Button><Button href="/services" variant="outline">See treatments</Button></div>
+        <span className="badge badge-lg mb-4 border-0 bg-base-200 font-bold text-primary">Now booking in Maadi</span>
+        <h1 className="mb-4 text-[clamp(2.4rem,5vw,4rem)] font-bold leading-[1.05]">Dentistry that feels calm.</h1>
+        <p className="mb-7 max-w-[46ch] text-lg text-info">Six specialist doctors, clear written prices and appointments that start on time. Check-ups, whitening, braces, implants and children's care under one roof.</p>
+        <div className="flex flex-wrap gap-3"><Button href="/book" variant="coral">Book a visit</Button><Button href="/treatments" variant="outline">See treatments</Button></div>
+        <p className="mt-5 text-sm text-info">★ 4.9 from 1,200 patient reviews</p>
       </div>
-      <HeroArt />
-    </section>
+      <Photo name="patient3" eager alt="Dentist with a patient" className="aspect-[4/3] w-full rounded-[2rem]" />
+    </Container>
   );
 }
