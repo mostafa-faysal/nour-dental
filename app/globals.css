@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@plugin "daisyui" { themes: false; }
+
+/* Custom DaisyUI theme: calm, light, rounded. Teal and coral on warm sand. */
+@plugin "daisyui/theme" {
+  name: "nour";
+  default: true;
+  color-scheme: light;
+  --color-base-100: #fbf8f3;
+  --color-base-200: #e8f4f2;
+  --color-base-300: #d8e5e3;
+  --color-base-content: #10343c;
+  --color-primary: #0f8b8d;
+  --color-primary-content: #ffffff;
+  --color-secondary: #ec6f56;
+  --color-secondary-content: #ffffff;
+  --color-accent: #7ec9c6;
+  --color-accent-content: #10343c;
+  --color-neutral: #10343c;
+  --color-neutral-content: #bfe0dd;
+  --color-info: #5f7f84;
+  --color-success: #0b7a50;
+  --color-warning: #e0a030;
+  --color-error: #c9432a;
+  --radius-selector: 99rem;
+  --radius-field: .75rem;
+  --radius-box: 1.25rem;
+  --border: 1.5px;
+}
+
+body { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; font-size: 17px; line-height: 1.65; }
