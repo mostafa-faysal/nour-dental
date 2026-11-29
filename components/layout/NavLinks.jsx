@@ -12,7 +12,7 @@ export default function NavLinks() {
       {LINKS.map(([label, href]) => (
         <Link key={href} href={href} className={`hidden rounded-full px-3.5 py-2 text-[.93rem] hover:bg-base-200 hover:text-base-content lg:block ${path.startsWith(href) ? "bg-base-200 text-base-content" : "text-info"}`}>{label}</Link>
       ))}
-      <Button href="/book" variant="coral" className="btn-sm ml-2">Book a visit</Button>
+      <Button href="/book" variant="coral" className="btn-sm ml-2 px-4 text-sm md:px-7">Book a visit</Button>
     </nav>
   );
 }
